@@ -1,5 +1,7 @@
 # Llista de compra · Dummy-Robot v164
 
+La [configuració personal actual](Projecte/Configuracio.md), actualitzada el 8/12/2026, fa servir reductors nominals 100:1 i el [braç J2–J3 R3](../4.Model/Personal/J2-J3/R3/Brac_J2-J3_R3.step). Els components i imports d’aquesta pàgina recullen les alternatives estudiades el novembre. Per decidir les politges de la versió actual, consulta la [fitxa GT2](Projecte/Transmissio-GT2.md).
+
 Preus de referència consultats el 13 de novembre de 2026. Confirma el preu final, l’IVA, l’estoc i el transport segons el país d’entrega. Les files sense preu publicat queden pendents d’oferta.
 
 Tria l’**opció A** si vols seguir el muntatge original, o l’**opció B** si vols adaptar-lo als components d’AliExpress. Compta el material comú una sola vegada.
