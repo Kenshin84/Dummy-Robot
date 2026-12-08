@@ -5,7 +5,7 @@ La reducció nominal de tots els reductors nous és **100:1**, confirmada per l�
 | Grup | Decisió o component | Estat |
 | --- | --- | --- |
 | Reductors NEMA 17 | [Planetari AliExpress 1005003499502668](https://es.aliexpress.com/item/1005003499502668.html), variant 100:1 | Reducció confirmada. L’anunci indica entrada de 5 mm. Cal registrar la sortida, la llargada i el muntatge real per eix. |
-| Braç J2/J3 | [Brac_J2-J3_R3.step](../../4.Model/Personal/J2-J3/R3/Brac_J2-J3_R3.step) | Revisió aportada per l’usuari. Encaix físic pendent. |
+| Braç J2/J3 | [R4 d’encaix](../../4.Model/Personal/J2-J3/R4/README.md) | Basada en R3, comprovada estàticament amb dos MG17-G100 i dos 42SHD0034-20B del muntatge. Prova física i resistència pendents. |
 | Encoders NEMA 17 | L’usuari ja els té | Referència, diàmetre, gruix, connector i posició de l’imant pendents de registrar. |
 | Motors J4–J6 | [AliExpress 1005010684595725](https://es.aliexpress.com/item/1005010684595725.html), reducció nominal 100:1 segons l’usuari | La fitxa no s’ha pogut llegir. Mida de motor, eix, corrent i llargada total pendents de comprovar. |
 | Encoders dels motors petits | Per preparar | Disseny i encaix pendents. |

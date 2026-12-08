@@ -8,7 +8,7 @@ Projecte original de [Zhihui Peng](https://github.com/peng-zhihui/Dummy-Robot). 
 
 | Fitxer o guia | Estat |
 | --- | --- |
-| [Braç J2–J3 R3](4.Model/Personal/J2-J3/R3/Brac_J2-J3_R3.step) | Revisió incorporada el 8/12/2026; un sòlid CAD vàlid. Encaix físic pendent. |
+| [Braç J2–J3 R4](4.Model/Personal/J2-J3/R4/README.md) | STEP, SolidWorks i STL; encaix estàtic comprovat amb els motors i reductors. Prova física pendent. |
 | [Configuració actual](5.Docs/Projecte/Configuracio.md) | Reductors 100:1; encoders NEMA 17 disponibles. |
 | [Politges GT2](5.Docs/Projecte/Transmissio-GT2.md) | Dents i cotes de compra segons el recorregut de cada transmissió. |
 | [Manual en preparació](5.Docs/Projecte/Manual.md) | Muntatge, encoders i proves per completar. |
